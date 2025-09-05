@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Hoosier Lottery Numbers</title>
 </head>
 <body>
     <div>
@@ -33,10 +33,9 @@
         // WHILE LOOP
         let whileStr = "";
         let count = 0;
-        let whileRandomNum = -1;
 
         while (count < DELIMITER) {
-            whileRandomNum = Math.floor(Math.random() * 50);
+            let whileRandomNum = Math.floor(Math.random() * 50);
             whileStr += `${whileRandomNum} `;
             console.log(`The number is ${whileRandomNum}, loop successful.`);
             count++;
@@ -44,4 +43,5 @@
         whileResult.innerHTML = whileStr;
     </script>
 </body>
+
 </html>
